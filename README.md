@@ -1,4 +1,4 @@
-# Deeptech Founder
+# Deeptech Founder plugin
 
 Wilbe's company-building guidance for scientists and engineers, from the first idea through pre-seed. Use it to choose a first customer, decide what a pilot should prove, or work through a spinout, raise or deck.
 
@@ -10,7 +10,7 @@ Connect your Wilbe account when you want to work on your own profile, applicatio
 
 ## Guidance and data
 
-Wilbe does not receive your prompt, conversation or files when your assistant looks up general guidance. The lookup sends Wilbe only preset categories, such as fundraising or customer pilots. For an account action, the assistant sends the information you choose to use for that action.
+Wilbe does not receive your prompts, conversation or files when your assistant looks up general guidance. For an account action, the assistant sends the information you choose to use for that action.
 
 This repository contains the installable plugin. The connector runs on Wilbe's platform and reads current guidance from Wilbe's publishing store. The assistant applies that guidance to your question.
 
