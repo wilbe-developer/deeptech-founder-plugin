@@ -14,4 +14,4 @@ Wilbe does not receive your prompts, conversation or files when your assistant l
 
 This repository contains the installable plugin. The connector runs on Wilbe's platform and reads current guidance from Wilbe's publishing store. The assistant applies that guidance to your question.
 
-[Product and support](https://www.wilbe.com/deeptech-founder) · [Privacy Policy](https://www.wilbe.com/privacy-policy) · [Terms of use](https://www.wilbe.com/deeptech-founder#terms)
+[Product information](https://www.wilbe.com/deeptech-founder) · [Email support](mailto:support@wilbe.com) · [Privacy Policy](https://www.wilbe.com/privacy-policy) · [Terms of use](https://www.wilbe.com/deeptech-founder#terms)
