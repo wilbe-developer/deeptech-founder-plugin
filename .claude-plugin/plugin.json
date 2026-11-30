@@ -7,5 +7,6 @@
     "url": "https://www.wilbe.com"
   },
   "homepage": "https://www.wilbe.com/deeptech-founder",
+  "privacyPolicyUrl": "https://www.wilbe.com/privacy-policy",
   "mcpServers": "./.mcp.json"
 }
