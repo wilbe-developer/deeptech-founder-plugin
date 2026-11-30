@@ -1,0 +1,6 @@
+interface:
+  display_name: "Deeptech Founder"
+  short_description: "Plan and review pilots, first sales and pre-seed milestones"
+  default_prompt: "Use $deeptech-founder to work out what evidence we need before committing to the next pilot, product build or raise."
+policy:
+  allow_implicit_invocation: true

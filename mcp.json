@@ -1,0 +1,9 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/mcp.schema.json",
+  "mcpServers": {
+    "deeptech-founder": {
+      "type": "streamable-http",
+      "url": "https://app.wilbe.com/api/deeptech-founder/mcp"
+    }
+  }
+}

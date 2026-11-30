@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "deeptech-founder": {
+      "type": "http",
+      "url": "https://app.wilbe.com/api/deeptech-founder/mcp"
+    }
+  }
+}

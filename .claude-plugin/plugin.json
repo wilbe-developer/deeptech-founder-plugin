@@ -1,0 +1,11 @@
+{
+  "name": "deeptech-founder",
+  "version": "0.1.0",
+  "description": "Wilbe's startup guidance for scientists and engineers, from first customers and pilot design to spinouts and pre-seed.",
+  "author": {
+    "name": "Wilbe",
+    "url": "https://www.wilbe.com"
+  },
+  "homepage": "https://www.wilbe.com/deeptech-founder",
+  "mcpServers": "./.mcp.json"
+}

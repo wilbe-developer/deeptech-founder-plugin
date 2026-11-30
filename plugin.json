@@ -1,0 +1,42 @@
+{
+  "$schema": "https://agent-plugins.org/schemas/1.0.0/plugin.schema.json",
+  "name": "deeptech-founder",
+  "version": "0.1.0",
+  "description": "Wilbe's startup guidance for scientists and engineers, from first customers and pilot design to spinouts and pre-seed.",
+  "author": {
+    "name": "Wilbe",
+    "url": "https://www.wilbe.com"
+  },
+  "homepage": "https://www.wilbe.com/deeptech-founder",
+  "keywords": [
+    "deeptech",
+    "hardtech",
+    "science startup",
+    "engineering startup",
+    "university spinout",
+    "customer pilot",
+    "pre-seed"
+  ],
+  "extensions": {
+    "com.openai": {
+      "interface": {
+        "displayName": "Deeptech Founder",
+        "shortDescription": "From prototype to pre-seed",
+        "longDescription": "Make the next company decision with guidance from Wilbe's Build programme. Choose a first customer or a market for a science or engineering prototype. Draft a pilot, decide what evidence would justify the next spend, or work through co-founder roles, university IP, a pre-seed budget or a pitch deck. Keep and revise the decision as new evidence arrives. Guidance needs no Wilbe account. Connect your own account if you want to work on eligible Build materials, your profile or a Build Week application. Membership follows Wilbe’s existing review.",
+        "developerName": "Wilbe",
+        "websiteURL": "https://www.wilbe.com/deeptech-founder",
+        "defaultPrompt": [
+          "Two types of customer want to try our prototype. Which should we start with, and what would prove demand?",
+          "A manufacturer offered a paid pilot. What should we agree before spending on a custom setup?",
+          "Review our pre-seed plan. Which milestone should the round fund, and which claims need better evidence?"
+        ],
+        "logo": "./assets/icon.svg",
+        "composerIcon": "./assets/icon.svg",
+        "category": "Productivity",
+        "supportURL": "https://www.wilbe.com/deeptech-founder#support",
+        "privacyPolicyURL": "https://www.wilbe.com/privacy-policy",
+        "termsOfServiceURL": "https://www.wilbe.com/deeptech-founder#terms"
+      }
+    }
+  }
+}
